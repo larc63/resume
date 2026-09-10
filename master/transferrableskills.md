@@ -1,0 +1,12 @@
+### Transferrable Skills
+| | |
+| :-- | :-- | 
+| Technical Architecture	    | Full-Stack Development, System Integration, Low-Level Bridging, Cross-Compilation,Architected and implemented solutions that bridge proprietary embedded systems (C/z80) with modern web applications (Angular/TypeScript) via WebAssembly and Emscripten. |
+| Web/Front-End Expertise	    | Angular, TypeScript, Responsive Design, API Integration (RESTful),Designed and implemented Angular applications for calculator emulation, license activation, and user utilities, utilizing third-party SSO and communicating with Java/SpringBoot middleware. |
+| Embedded & Systems	        | Hardware Emulation, Low-Level Programming (C, z80), Communication Protocols (USB, WebSerial/WebUSB, JNI),Designed the glue layer for targeting embedded code on the web. Established cross-platform USB communication architecture using abstraction layers and JNI. |
+| DevOps & Automation	        | Build System Optimization, CI/CD, Scripting (Gulp, Node.js, Jenkins), Deployment,Developed and maintained complex build scripts, optimizing workflow into parallel Jenkins jobs, resulting in a 70% build time speed-up. |
+| Technical Leadership	    | Scrum Master, Technical Requirements, Cross-Functional Coordination, Code Review,Led development teams, serving as Scrum Master and Development Lead. Authored technical requirements based on user needs. Coordinated business-wide tech sharing sessions. |
+| Mentorship & Team Morale	| Empathetic Leadership, Mentoring, Knowledge Transfer,Managed and mentored engineering teams, offering tutorials and code deep-dives to improve team proficiency and maintain morale. |
+| Software Quality & Testing	| Test-Driven Development (TDD), Automation Frameworks, Code Quality Metrics,Prototyped automation frameworks (Node.js, Mocha, Selenium WebDriver). Designed and met code quality standards (unit testing, static analyzers, mandatory code reviews). |
+| Product & User Focus	    | User-Centered Design, Accessibility Implementation, Requirements Analysis,Prioritized user experiences for simpler, quicker solutions. Implemented code in z80 and JavaScript to enable screen reader accessibility for calculator emulators. |
+| Risk & Compliance	        | Open Source Auditing, Security Remediation,Responsible for reviewing third-party library lists to ensure eligibility and manage licensing. Led teams to address IT security scan concerns (modifying HTTP headers).|  |

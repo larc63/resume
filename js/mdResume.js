@@ -80,14 +80,16 @@ for (const job of data.work.jobs) {
         out.push(`#### ${job.employer} -- ${job.title}`);
     }
     out.push(job.description);
-    for (const R of job.roles) {
+    for (const role of job.roles) {
         // console.log(typeof(R))
-        switch (typeof (R)) {
+        switch (typeof (role)) {
             case 'object':
-                const desc = R.description.trim();
-                const t = R.title.trim();
-                const u = R.url?.trim();
-                const d = R.date;
+                const desc = role.description.trim();
+                const t = role.title.trim();
+                const u = role.url?.trim();
+                const p = role.product?.trim();
+                const tech = role.tech?.trim();
+                const d = role.date;
                 const flex = (t.length > 0 && d?.length > 0);
                 if (flex) {
                     out.push('<div style="display:flex;justify-content: space-between">')
@@ -106,13 +108,15 @@ for (const job of data.work.jobs) {
                     out.push('</div>')
                 }
                 if (desc.length > 0) {
-                    out.push(`${desc}`)
+                    out.push(`\n**Product(s)**: ${p}\n`);
+                    out.push(`**Technologies**: ${tech}\n`);
+                    out.push(`**Description**: ${desc}\n`);
                 }
                 out.push('\n<hr style="margin:none;color:#ddd">\n');
                 break;
             case 'string':
-                if (R.trim().length > 0) {
-                    out.push(`* ${R}`)
+                if (role.trim().length > 0) {
+                    out.push(`* ${role}`)
                 }
                 break;
         }
