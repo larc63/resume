@@ -5,8 +5,9 @@ This is a resume management repository for Luis A. Rodriguez Condit, a software 
 
 ## Repository Structure
 - `output/` - Contains tailored resume versions in Markdown format
-- `js/resumeData.js` - Source of truth for experience, skills, and project data
-- `output/MasterCV.md` - Comprehensive CV with all experience and projects
+- `resume_data.md` - Canonical career data; see its migration warning before using affected records
+- `js/resumeData.js` - Legacy data, useful for reconciling migration discrepancies
+- `output/MasterCV.md` - Historical CV, useful for reconciliation but not authoritative
 - `output/LuisARodriguez.md` - Current "generic" resume that can be used as the basis for tailored resume versions
 
 ## Code Style & Tone Guidelines
@@ -24,9 +25,9 @@ This is a resume management repository for Luis A. Rodriguez Condit, a software 
 - Date format: `*(Mon YYYY - Mon YYYY, City, State)*`
 
 ### Technical Content Rules
-1. **Never invent experience** - all claims must be verifiable from `resumeData.js` or `MasterCV.md`
+1. **Never invent experience** - substantiate claims in `resume_data.md`; confirm disputed or missing information with the user before adding it
 2. **Keep technology lists accurate** - don't add skills not present in source files
-3. **Maintain experience years** - Expert (10+), Proficient (5+), Currently Expanding (<2)
+3. **Experience years** - use only durations supported by the source; proficiency scores do not establish years of experience
 4. **Preserve project details** - dates, team sizes, and outcomes must match source data
 5. **WebAssembly usage** - WebAssembly was used in projects to make C/C++ code available on the web, not for speed optimizations
 6. **User numbers** - The 3.5 million users were not on a scalable web app, they were on a chrome app. Use millions or thousands of users when talking about usage, not this particular stat.
@@ -54,9 +55,8 @@ These rules reflect how human recruiters actually evaluate resumes, not ATS syst
 
 ### Show Individual Ownership
 - Bullets must reflect Luis's personal contribution, not the team's output
-- Bad: `Team delivered a high-performance emulator`
-- Good: `Designed and implemented the core instruction execution engine, achieving sub-millisecond performance`
-- Use first-person-implied ownership: "Built," "Designed," "Led" -- not "Helped," "Contributed to," or "Assisted with"
+- Distinguish individual work from team delivery, and include only outcomes supported by the source
+- Use first-person-implied ownership when supported; retain a supporting role when that is what the evidence establishes
 
 ### Maintain a Career Narrative
 - Experience sections should feel **directional**, not random
@@ -86,11 +86,7 @@ When asked to tailor a resume for a job posting:
 ## Common Tasks
 
 ### Creating a New Tailored Resume
-```bash
-# Copy from master or closest match
-cp output/LuisARodriguez.md output/LuisARodriguez_CompanyName_RoleTitle.md
-# Then tailor Professional Summary and Skills sections first
-```
+Use the `tailor-resume` skill to create a derivative in `output/`; keep `resume_data.md` as the career record.
 
 ### Emphasizing Specific Technologies
 - Move relevant tech to **top of Skills section**
@@ -98,18 +94,7 @@ cp output/LuisARodriguez.md output/LuisARodriguez_CompanyName_RoleTitle.md
 - Update Technical Profile in Professional Summary
 
 ### Performance Optimization Focus
-Reference these proven achievements:
-- 70% build-time reduction (Jenkins parallelization)
-- 30%+ memory footprint reduction (JVM tuning)
-- Sub-millisecond instruction execution (JavaFX emulator)
-
-### J2ME/Mobile Game Development
-Reference these roles when relevant:
-- Gameloft (2005-2008): J2ME optimization, resource-constrained devices
-- Digital Chocolate (2009-2010): BREW/J2ME porting, in-app purchases
-
-
-```
+Select achievements supported by the canonical source, such as the Jenkins build-time reduction; verify the precise outcome and scope.
 
 ## Questions to Ask Before Generating Content
 1. What job description are we tailoring for?
